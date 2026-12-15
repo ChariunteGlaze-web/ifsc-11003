@@ -1,46 +1,246 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <meta name="description" content="Chariunte Glaze's IFSC 11003 web development assignments and projects."> 
+    <meta name="author" content="Chariunte Glaze"> 
+    <title>IFSC 11003 | Chariunte Glaze</title> 
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="IFSC 11003 student assignments and projects">
-    <meta name="author" content="Chariunte Glaze">
-    <title>IFSC 11003 | Chariunte Glaze</title>
-</head>
+    <style> 
+        * { 
+            box-sizing: border-box; 
+        } 
+  
+        html { 
+            scroll-behavior: smooth; 
+        } 
 
-<body>
+        body { 
+            margin: 0; 
+            background-color: #071C2C; 
+            color: #ffffff; 
+            font-family: Arial, sans-serif; 
+            line-height: 1.6; 
+        } 
 
-    <h1 id="home">Chariunte Glaze</h1>
+        header { 
+            background: linear-gradient(135deg, #0C2D42, #087E96); 
+            text-align: center; 
+            padding: 75px 20px; 
+        } 
 
-    <nav aria-label="Main navigation">
-        <ul>
-            <li><a href="prototype/index.html">Prototype HTML Assignment</a></li>
-            <li><a href="css-demo/index.html">CSS Demo</a></li>
-            <li><a href="html-five/index.html">HTML 5</a></li>
-            <li><a href="assets/img/kitten.webp">CSS Diner</a></li>
+        header h1 { 
+            font-size: 42px; 
+            margin-bottom: 5px; 
+        } 
 
-            <li>Positioning Lab
-                <ul>
-                    <li><a href="positioning-lab/float-1.html">Float 1</a></li>
-                    <li><a href="positioning-lab/float-2.html">Float 2</a></li>
-                    <li><a href="positioning-lab/absolute-1.html">Absolute 1</a></li>
-                    <li><a href="positioning-lab/absolute-2.html">Absolute 2</a></li>
-                </ul>
-            </li>
+        header h2 { 
+            color: #48DDF2; 
+            font-size: 23px; 
+            margin-top: 0; 
+        } 
 
-            <li>Grid Lab
-                <ul>
-                    <li><a href="css-grid-lab/grid-two-col-left.html">Grid Two Col Left</a></li>
-                    <li><a href="css-grid-lab/grid-two-col-right.html">Grid Two Col Right</a></li>
-                    <li><a href="css-grid-lab/grid-two-col-stacked.html">Grid Two Col Stacked</a></li>
-                    <li><a href="css-grid-lab/grid-two-col-equal.html">Grid Two Col Equal</a></li>
-                </ul>
-            </li>
-        </ul>
-    </nav>
+        header p { 
+            color: #D5EAF0; 
+        } 
 
-    <p>Welcome to my IFSC 11003 assignments page or whatever you desire.</p>
+        .tag { 
+            color: #48DDF2; 
+            font-weight: bold; 
+            letter-spacing: 2px; 
+        } 
 
-</body>
-</html>
+nav {
+    background-color: #0C2638;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    border-bottom: 2px solid #12BFD4;
+}
+
+        nav a { 
+            color: #ffffff; 
+            text-decoration: none; 
+            margin: 0 12px; 
+            font-weight: bold; 
+        } 
+
+        nav a:hover { 
+            color: #48DDF2; 
+        } 
+
+        main { 
+            max-width: 1050px; 
+            margin: 40px auto; 
+            padding: 20px; 
+        } 
+
+        section { 
+            margin-bottom: 35px; 
+        } 
+
+        h2 { 
+            color: #48DDF2; 
+            border-bottom: 2px solid #147C91; 
+            padding-bottom: 10px; 
+        } 
+
+        .assignment-grid { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); 
+            gap: 20px; 
+        } 
+
+        .card { 
+            background-color: #123B50; 
+            border: 1px solid #17627A; 
+            border-radius: 12px; 
+            padding: 22px; 
+            transition: 0.3s; 
+        } 
+
+        .card:hover { 
+            transform: translateY(-5px); 
+            border-color: #48DDF2; 
+            background-color: #174B62; 
+        } 
+
+        .card h3 { 
+            color: #48DDF2; 
+            margin-top: 0; 
+        } 
+
+        .card p { 
+            color: #C2D9E4; 
+        } 
+
+        .card a { 
+            display: inline-block; 
+            background-color: #12BFD4; 
+            color: #071C2C; 
+            text-decoration: none; 
+            padding: 9px 16px; 
+            border-radius: 6px; 
+            font-weight: bold; 
+            margin-top: 8px; 
+        } 
+
+        .card a:hover { 
+            background-color: #ffffff; 
+        } 
+
+        .lab-list { 
+            list-style: none; 
+            padding: 0; 
+        } 
+
+        .lab-list li { 
+            background-color: #123B50; 
+            padding: 13px 18px; 
+            margin: 10px 0; 
+            border-radius: 8px; 
+            border-left: 4px solid #12BFD4; 
+        } 
+
+        .lab-list a { 
+            color: #ffffff; 
+            text-decoration: none; 
+        } 
+
+        .lab-list a:hover { 
+            color: #48DDF2; 
+        } 
+
+        footer { 
+            background-color: #0C2638; 
+            text-align: center; 
+            padding: 25px; 
+            color: #B6CED9; 
+            border-top: 2px solid #12BFD4; 
+        } 
+
+        @media (max-width: 600px) { 
+            header h1 { 
+                font-size: 32px; 
+            } 
+
+            nav a {
+                display: inline-block; 
+                margin: 6px; 
+            } 
+        } 
+    </style> 
+</head> 
+
+<body> 
+    <header id="home"> 
+        <p class="tag">IFSC 11003 | STUDENT PORTFOLIO</p> 
+        <h1>Chariunte Glaze</h1> 
+        <h2>My Web Development Journey</h2> 
+        <p> 
+            Welcome to my collection of HTML, CSS, and 
+            web development assignments. 
+        </p> 
+    </header> 
+    <nav aria-label="Main navigation"> 
+        <a href="#assignments">Assignments</a> 
+        <a href="#positioning">Positioning Lab</a> 
+        <a href="#grid">Grid Lab</a> 
+    </nav> 
+
+    <main> 
+        <section id="assignments"> 
+            <h2>My Assignments</h2> 
+            <div class="assignment-grid"> 
+                <article class="card"> 
+                    <h3>01. Prototype HTML</h3> 
+                    <p>My introduction to HTML structure and webpage development.</p> 
+                    <a href="prototype/index.html">View Assignment</a> 
+                </article> 
+                <article class="card"> 
+                    <h3>02. CSS Demo</h3> 
+                    <p>Exploring CSS styling, colors, and webpage presentation.</p> 
+                    <a href="css-demo/index.html">View Assignment</a> 
+                </article> 
+                <article class="card"> 
+                    <h3>03. HTML5</h3> 
+                    <p>Learning semantic HTML and accessible webpage structure.</p> 
+                    <a href="html-five/index.html">View Assignment</a> 
+                </article> 
+                <article class="card"> 
+                    <h3>04. CSS Diner</h3> 
+                    <p>Practicing CSS selectors and understanding how they work.</p> 
+                    <a href="assets/img/kitten.webp">View Assignment</a> 
+                </article> 
+            </div> 
+        </section> 
+        <section id="positioning"> 
+            <h2>Positioning Lab</h2> 
+            <ul class="lab-list"> 
+                <li><a href="positioning-lab/float-1.html">Float 1</a></li> 
+                <li><a href="positioning-lab/float-2.html">Float 2</a></li> 
+                <li><a href="positioning-lab/absolute-1.html">Absolute 1</a></li> 
+                <li><a href="positioning-lab/absolute-2.html">Absolute 2</a></li> 
+            </ul> 
+        </section> 
+        <section id="grid"> 
+            <h2>Grid Lab</h2> 
+            <ul class="lab-list"> 
+                <li><a href="css-grid-lab/grid-two-col-left.html">Grid Two Col Left</a></li> 
+                <li><a href="css-grid-lab/grid-two-col-right.html">Grid Two Col Right</a></li> 
+                <li><a href="css-grid-lab/grid-two-col-stacked.html">Grid Two Col Stacked</a></li> 
+                <li><a href="css-grid-lab/grid-two-col-equal.html">Grid Two Col Equal</a></li> 
+            </ul> 
+        </section> 
+    </main> 
+    <footer> 
+        <p>Designed by Chariunte Glaze</p> 
+        <p>IFSC 11003 | Web Foundations</p> 
+        <p>&copy; 2026 All Rights Reserved</p> 
+    </footer> 
+</body> 
+</html> 
