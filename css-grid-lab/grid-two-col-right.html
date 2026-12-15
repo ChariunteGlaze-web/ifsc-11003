@@ -27,12 +27,38 @@
       padding: 20px;
     }
 
-    main {
-      display: grid;
-      gap: 20px;
-      max-width: 80vw;
-      margin: 20px auto;
-    }
+main {
+  display: grid;
+  gap: 20px;
+  max-width: 80vw;
+  margin: 20px auto;
+
+  grid-template-columns: 3fr 1fr;
+  grid-template-areas:
+    "header header"
+    "content aside"
+    "blog aside"
+    "footer footer";
+}
+.primary:first-child {
+  grid-area: header;
+}
+
+#content {
+  grid-area: content;
+}
+
+#blog {
+  grid-area: blog;
+}
+
+aside {
+  grid-area: aside;
+}
+
+.primary:last-child {
+  grid-area: footer;
+}
   </style>
 
 </head>

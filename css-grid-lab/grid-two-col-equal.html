@@ -27,12 +27,19 @@
       padding: 20px;
     }
 
-    main {
-      display: grid;
-      gap: 20px;
-      max-width: 80vw;
-      margin: 20px auto;
-    }
+main {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  max-width: 80vw;
+  margin: 20px auto;
+}
+
+/* Make header, aside and footer span both columns */
+.primary,
+aside {
+  grid-column: 1 / -1;
+}
   </style>
 
 </head>

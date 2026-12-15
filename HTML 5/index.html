@@ -1,0 +1,282 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Understanding Semantic HTML | Web Foundations</title>
+    <meta name="description" content="Learn how semantic HTML improves webpage structure, accessibility, and maintainability." />
+    <meta name="author" content="Web Foundations" />
+</head>
+
+<body>
+
+    <header>
+        <h1>Web Foundations: Building Meaningful Pages</h1>
+        <p>Learning the foundations of modern web development.</p>
+
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#html-basics">HTML Basics</a></li>
+                <li><a href="#accessibility">Accessibility</a></li>
+                <li><a href="#resources">Resources</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="home">
+
+        <article>
+            <header>
+                <h2>Understanding Semantic HTML</h2>
+                <p>
+                    The web is more than a collection of visually formatted
+                    documents. HTML provides meaning and structure to content
+                    so browsers, search engines, assistive technologies, and
+                    people can better understand how information is organized.
+                </p>
+            </header>
+
+            <section id="html-basics">
+                <h3>What Is HTML?</h3>
+
+                <p>
+                    HTML stands for <strong>HyperText Markup Language</strong>.
+                    It describes the structure and meaning of content rather
+                    than how that content should look. CSS is generally
+                    responsible for presentation, while JavaScript can add
+                    behavior and interactivity.
+                </p>
+            </section>
+
+            <section id="accessibility">
+                <h3>Why Semantics Matter</h3>
+
+                <p>
+                    Semantic HTML uses elements according to the meaning of
+                    the content they contain. Choosing an element because of
+                    what it represents produces documents that are easier
+                    to understand and maintain.
+                </p>
+
+                <p>
+                    Semantic structure is especially important for
+                    <strong>accessibility</strong>. Screen readers and other
+                    assistive technologies use document structure to help
+                    users navigate major regions, headings, and lists.
+                </p>
+
+                <p>
+                    Developers should not choose HTML elements simply because
+                    they make text bold, italic, large, or small. Content
+                    meaning should determine the markup, while CSS controls
+                    visual presentation.
+                </p>
+
+                <p>
+                    The Web Accessibility Initiative, commonly abbreviated
+                    <abbr title="Web Accessibility Initiative">WAI</abbr>,
+                    develops standards and supporting materials that help
+                    make the web more accessible.
+                </p>
+            </section>
+
+            <section>
+                <h3>Common Principles for Well-Structured Pages</h3>
+
+                <ul>
+                    <li>Use headings to create a logical document outline.</li>
+                    <li>Organize related content into meaningful sections.</li>
+                    <li>Use lists when items have a clear relationship.</li>
+                    <li>Provide useful text alternatives for meaningful images.</li>
+                    <li>Use links that clearly describe their destination.</li>
+                    <li>Keep document structure separate from presentation.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h3>Steps for Reviewing an HTML Document</h3>
+
+                <ol>
+                    <li>Identify the major regions of the page.</li>
+                    <li>Check that headings create a logical hierarchy.</li>
+                    <li>Review lists, quotations, and abbreviations.</li>
+                    <li>Confirm that images have appropriate alternative text.</li>
+                    <li>Inspect the document for incorrectly used elements.</li>
+                    <li>Run the completed page through an HTML validator.</li>
+                </ol>
+            </section>
+
+            <section>
+                <h3>Useful HTML Terms</h3>
+
+                <dl>
+                    <dt><strong>Element</strong></dt>
+                    <dd>
+                        A structural or semantic component of an HTML
+                        document, such as headings, paragraphs, links, and lists.
+                    </dd>
+
+                    <dt><strong>Attribute</strong></dt>
+                    <dd>
+                        Additional information placed on an HTML element.
+                        Attributes describe characteristics such as link
+                        destinations and image sources.
+                    </dd>
+
+                    <dt><strong>Semantic HTML</strong></dt>
+                    <dd>
+                        The practice of choosing HTML elements based on
+                        the meaning and purpose of their content.
+                    </dd>
+
+                    <dt><strong>Validation</strong></dt>
+                    <dd>
+                        The process of checking markup against HTML
+                        specification rules to identify errors.
+                    </dd>
+
+                    <dt><strong>Progressive Enhancement</strong></dt>
+                    <dd>
+                        An approach that begins with meaningful, accessible
+                        content before adding advanced presentation or behavior.
+                    </dd>
+                </dl>
+            </section>
+
+            <section>
+                <h3>Writing Code Clearly</h3>
+
+                <p>
+                    HTML documents are easier to maintain when developers
+                    follow consistent formatting conventions. For example,
+                    a developer might use the code fragment
+                    <code>class="featured"</code> to identify a particular
+                    classification within a document.
+                </p>
+
+                <p>
+                    When referring to code in technical writing, it is
+                    important to distinguish the code itself from the
+                    surrounding explanation.
+                </p>
+            </section>
+
+            <section>
+                <h3>A Perspective on the Web</h3>
+
+                <p>
+                    <cite>Tim Berners-Lee</cite> has emphasized that the
+                    value of the web comes from its ability to connect
+                    people and information.
+                </p>
+
+                <blockquote cite="https://www.w3.org/standards/webdesign/accessibility">
+                    <p>
+                        “The power of the Web is in its universality.
+                        Access by everyone regardless of disability is
+                        an essential aspect.”
+                    </p>
+                </blockquote>
+
+                <p>
+                    This statement reflects an important principle behind
+                    accessible web development and the work of the
+                    <abbr title="World Wide Web Consortium">W3C</abbr>.
+                </p>
+            </section>
+
+            <section>
+                <h3>Semantic Structure in Practice</h3>
+
+                <p>
+                    A well-structured page does not need to be visually
+                    complicated. Even a simple article can contain several
+                    meaningful regions. The page might begin with introductory
+                    information and navigation, followed by its primary
+                    content. Related topics can be grouped together while
+                    remaining part of a larger article.
+                </p>
+
+                <p>
+                    A heading is not simply large text. A quotation is not
+                    simply indented text. Important content is not simply
+                    bold text. Each has meaning that can be represented
+                    directly in HTML.
+                </p>
+
+                <figure>
+                    <img
+                        src="https://placehold.co/800x400/26374a/ffffff?text=Semantic+HTML+Page+Structure"
+                        alt="Illustration representing a webpage divided into a header, navigation, main content, article sections, and footer."
+                        width="800"
+                        height="400"
+                    />
+                    <figcaption>
+                        Semantic HTML gives different regions of a webpage
+                        meaningful roles rather than treating the entire page
+                        as one collection of generic containers.
+                    </figcaption>
+                </figure>
+            </section>
+
+            <section id="resources">
+                <h3>Recommended Resources</h3>
+
+                <ul>
+                    <li>
+                        <a href="https://developer.mozilla.org/en-US/docs/Web/HTML">
+                            MDN Web Docs
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://html.spec.whatwg.org/">
+                            HTML Living Standard
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://www.w3.org/WAI/">
+                            Web Accessibility Initiative
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://validator.w3.org/">
+                            W3C Markup Validation Service
+                        </a>
+                    </li>
+                </ul>
+            </section>
+
+        </article>
+
+        <section id="contact">
+            <h2>About This Site</h2>
+
+            <p>
+                Web Foundations is a learning resource for students studying
+                modern front-end development. The material emphasizes
+                standards-based development, semantic HTML, accessibility,
+                and the use of the native web platform.
+            </p>
+
+            <p>Content prepared for Web Foundations.</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>
+            <small>
+                &copy; 2026 Web Foundations. All rights reserved.
+            </small>
+        </p>
+
+        <p>
+            <a href="#home">Back to top</a>
+        </p>
+    </footer>
+
+</body>
+</html>
